@@ -49,7 +49,7 @@ let package = Package(
       name: "MolocoAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/Moloco/MolocoAdapter-4.13.0.0.zip",
-      checksum: "47bef7ec1a1981664b26e9e1da42eee5d21ed1dfd4bb969af4113fb8902c536f"
+      checksum: "d6f688321f5d48a3567f5367cbc6be6aeea5f99fd431d7bdb9cc9676192fd447"
     ),
   ]
 )
